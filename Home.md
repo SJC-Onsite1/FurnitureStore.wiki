@@ -1,4 +1,4 @@
-<h2 align="center">Welcome to the FurnitureStore wiki!</h2>
+# Welcome to the FurnitureStore wiki!
 
 <p>Данный проект решает задачу построения Веб-приложения, реализующего бизнес-модель <b>"Предприятие по сборке и продаже мебели"</b></p>
 <p>Проект подразумевает использование следующих технологий:<b>Spring MVC, Hibernate, JSP/JSTL, Maven, DHTML.<b></p>
