@@ -21,14 +21,15 @@ It should be mentioned, that there is a type of pages available for **all types 
 
 - [authorization / registration page](#auth)
 
-### <a name="admin_pages"></a>Страницы доступные администратору системы:
 
-- [страница управления каталогом товаров](#product_catalog_management)
-- [страница управления акциями на товары](#sales_management)
-- [страница управления бонусной схемой](#bonus_management)
-- [страница управления схемами расчета](#payment_scheme_management)
-- [страница управления отзывами](#feedback_management)
-- [страница администрирования пользователей](#user_managment)
+### <a name="admin_pages"></a>Pages available for administrators:
+
+- [product catalog management page](#product_catalog_management)
+- [sales managment page](#sales_management)
+- [bonus scheme management page](#bonus_management)
+- [paymenet schemes management page](#payment_scheme_management)
+- [feedback management page](#feedback_management)
+- [users administration page](#user_managment)
 
 ### <a name="company_pages"></a>Страницы доступные компании
 - [профиль компании](#company_profile)
