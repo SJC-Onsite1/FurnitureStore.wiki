@@ -3,7 +3,7 @@
 
 This project is  realization of a store for a company that does furniture assembling.
 
-Our team's taske to do a research of the problem from the perspective of **three stakeholders**: _a company, a customer and a provider of furniture details._
+Our team's task was to do a research of the problem from the perspective of **three stakeholders**: _a company, a customer and a provider of furniture details._
 
 Development tasks of one of this **three parts** were assigned to each team member.
 
