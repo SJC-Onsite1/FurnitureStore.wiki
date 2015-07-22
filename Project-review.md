@@ -5,7 +5,7 @@ This project is  realization of a store for a company that does furniture assemb
 
 Our team's task was to do a research of the problem from the perspective of **three stakeholders**: _a company, a customer and a provider of furniture details._
 
-Development tasks of one of this **three parts** were assigned to each team member.
+Development tasks of each of this **three parts** were separated between team members.
 
 The project involves the use of following **technologies**:
 
