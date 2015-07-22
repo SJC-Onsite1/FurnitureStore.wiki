@@ -50,7 +50,6 @@ It should be mentioned, that there is a type of pages available for **all types 
 ### <a name="user_pages"></a>Pages available for customers:
 - [personal profile](#user_profile)
 - [list of orders](#orders_user)
-- [order info pages](#order_info)
 - [catalog of products](#product_catalog)
 - [products info pages](#product_info)
 - [shipping cart](#bucket)
@@ -155,8 +154,7 @@ Shows a list of registered orders with the status of their execution.
 You expand each element to watch info about each of them.
 
 
-### <a name="order_info"></a>Информация о заказе
-Указан перечень товаров с указанием количества и статусом выполнения в связи с наличием/ отсутствием на складе требуемых модулей.
+
 
 ### <a name="product_info"></a> Product Information
 
@@ -165,7 +163,7 @@ Contains product info, the list of modules, the price, discount and a list of fe
 It is possible to add your feedback.
 
 
-### <a name="bucket"></a>Корзина
+### <a name="bucket"></a>Shipping cart
 Shows a  list of chosen products, their number and total price. It is possible to remove an item and register your order.
 
 ### <a name="product_catalog_management"></a>Product catalog management page
