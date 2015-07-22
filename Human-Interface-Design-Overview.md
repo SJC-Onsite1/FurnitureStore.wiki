@@ -19,7 +19,7 @@ Pages available for:
 
 It should be mentioned, that there is a type of pages available for **all types of users**:
 
-- [uthorization / registration page](#auth)
+- [authorization / registration page](#auth)
 
 ### <a name="admin_pages"></a>Страницы доступные администратору системы:
 
