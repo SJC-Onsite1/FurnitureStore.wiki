@@ -1,0 +1,26 @@
+# Welcome to the Furniture Store wiki!
+
+
+The project is a realization of a store for a company that does furniture assembling.
+
+Our team's taske to do a research of the problem from the perspective of **three stakeholders**: _a company, a customer and a provider of furniture details._
+
+Development tasks of one of this **three parts** were assigned to each team member.
+
+The project involves the use of following **technologies**:
+
+ - Spring MVC;
+ - Hibernate;
+ - JSP / JSTL;
+ - Maven;
+ - DHTML;
+
+The solution provided by development group **Onsite-1 SJC-2015**:
+
+ - Maxim Sorokin
+ - Vitaly Zanevsky
+ - Dobrilko Ekaterina
+
+**Problem description:**
+
+https://github.com/SJC-2015/Tasks/wiki/Project-2
