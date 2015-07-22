@@ -26,9 +26,9 @@ It should be mentioned, that there is a type of pages available for **all types 
 
 - [product catalog management page](#product_catalog_management)
 - [sales managment page](#sales_management)
-- [bonus scheme management page](#bonus_management)
-- [paymenet schemes management page](#payment_scheme_management)
-- [feedback management page](#feedback_management)
+- [bonuses management page](#bonus_management)
+- [payment schemes management page](#payment_scheme_management)
+- [feedbacks management page](#feedback_management)
 - [users administration page](#user_managment)
 
 ### <a name="company_pages"></a>Страницы доступные компании
