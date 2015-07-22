@@ -8,16 +8,18 @@ Each type of user will have a list of available actions and, therefore, a list o
  
 For navigation ease, hereinafter descriptions of this pages will be separated on  **four following sections**:
 
-Страницы доступные:
 
- - [администратору системы](#admin_pages)
- - [компании](#company_pages)
- - [поставщикам](#provider_pages)
- - [обычным пользователям](#user_pages)
+Pages available for:
 
-Следует также отметить тип страниц доступный **всем пользователям**:
+ - [administrators](#admin_pages)
+ - [company users](#company_pages)
+ - [provider users](#provider_pages)
+ - [customers](#user_pages)
 
-- [страница авторизации / регистрации](#auth)
+
+It should be mentioned, that there is a type of pages available for **all types of users**:
+
+- [uthorization / registration page](#auth)
 
 ### <a name="admin_pages"></a>Страницы доступные администратору системы:
 
