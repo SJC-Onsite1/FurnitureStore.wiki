@@ -31,29 +31,35 @@ It should be mentioned, that there is a type of pages available for **all types 
 - [feedbacks management page](#feedback_management)
 - [users administration page](#user_managment)
 
-### <a name="company_pages"></a>Страницы доступные компании
-- [профиль компании](#company_profile)
-- [страница администрирования заказов ](#order_list)
-- [каталог модулей](#module_list)
-- [каталог товаров](#product_catalog)
-- [страница оформления заявки поставщику](#request_page_company)
-- [список поставщиков с информацией о них](#supplier_info)
+
+### <a name="company_pages"></a>Pages available for company users:
+- [company profile](#company_profile)
+- [orders management page](#order_list)
+- [catalog of modules](#module_list)
+- [catalog of products](#product_catalog)
+- [request registration page](#request_page_company)
+- [list of providers](#supplier_info)
 
 
-### <a name="provider_pages"></a>Страницы доступные поставщикам
-- [профиль поставщика](#provider_profile)
-- [страница управления заявками на выполнение](#request_page)
-- [страница управления отчетами](#reports)
-- [перечень поставляемых модулей](#modules)
+### <a name="provider_pages"></a>Pages available for provider users:
+- [provider profile](#provider_profile)
+- [requests management page](#request_page)
+- [reports management page](#reports)
+- [list of provided modules](#modules)
 
-
-### <a name="user_pages"></a>Страницы доступные обычным пользователям
-- [личный профиль](#user_profile)
-- [список заказов](#orders_user)
-- [информация о заказе](#order_info)
-- [каталог товаров](#product_catalog)
-- [информация о товаре](#product_info)
-- [корзина](#bucket)
+Pages available for customers:
+-personal profile
+-list of orders
+- order info pages
+- catalog of products
+- products info pages
+### <a name="user_pages"></a>Pages available for customers:
+- [personal profile](#user_profile)
+- [list of orders](#orders_user)
+- [order info pages](#order_info)
+- [catalog of products](#product_catalog)
+- [products info pages](#product_info)
+- [shipping cart](#bucket)
 
 
 ### <a name="auth"></a>Страница авторизации/регистрации
