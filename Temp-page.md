@@ -2,14 +2,14 @@
 ## Описание
 1. [Design tools](#tools)
 2. [Entities](#entities)
-3. [Entities description](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D1%85-%D1%81%D1%83%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9)
+3. [Entities description](#entities_desc)
 4. [Table Relationships](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B2%D1%8F%D0%B7%D0%B5%D0%B9)
 5. [Model](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2-sybase-powerdesigner)
 
 ## <a name="tools"></a>Модель данных
 The CASE-tool Sybase PowerDesigner 16.5.0.3982. was used to create a database model.
 ## <a name ="entities"> </a> Entities
-Все сущности будут описаны в следующем формате: _русское название_ (_название сущности в базе данных_).
+All entities names corresponds to the names of tables in the database.
 Entities:
  * [User](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-user)
  * [Role](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A0%D0%BE%D0%BB%D1%8C-role)
@@ -34,7 +34,7 @@ Entities:
  * [CargoUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D0%BC%D1%8B%D0%B9-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-cargounit)
  * [StorageModuleUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9-storagemoduleunit)
 
-## Описание основных сущностей
+## <a name = "entities_desc"> </a> Описание основных сущностей
 В данном разделе подробно описаны сущности модели данных. Дана характеристика каждого атрибута сущности:
 * Название
 * Тип данных
