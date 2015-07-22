@@ -6,7 +6,7 @@ For the realization of the shop, which can set up and assembly furniture, we sho
 ## A layer for saving and working with data.
 For working with data and making different operations on it, we decided to use a relational database management system MySQL. For possibility of using different kinds of mapping the data there was selected a storage engine for MySQL InnoDB.
 
-A design pattern DAO is used in out application to provide an abstract interface to some type of data in our database.
+A design pattern DAO is used in our application to provide an abstract interface to some type of data in our database.
 Hiernate is used as a framework for mapping an object-oriented domain model to a traditional relational database. To save Java-objects in database Java Persistence API is used.
 
 ## A layer for processing the data and user's requests.
