@@ -3,8 +3,8 @@
 1. [Design tools](#tools)
 2. [Entities](#entities)
 3. [Entities description](#entities_desc)
-4. [Table Relationships](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B2%D1%8F%D0%B7%D0%B5%D0%B9)
-5. [Model](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2-sybase-powerdesigner)
+4. [Table Relationships](#relations)
+5. [Model](#model)
 
 ## <a name="tools"></a>Модель данных
 The CASE-tool Sybase PowerDesigner 16.5.0.3982. was used to create a database model.
@@ -258,7 +258,7 @@ Entities:
 **Цена единицы модуля** - текущая цена единицы модуля.<br/>
 **Дата поставки** - дата поставки модуля на склад.<br/>
 
-## Описание связей
+## <a name = "relations"> </a> Table Relationships
 
 1. **Связь провайдер-пользователь.** Провайдер может иметь несколько пользователей. Тип связи - один ко многим.
 2. **Связь провайдер-запроса.** Провайдеру может быть направлено несколько запросов. Тип связи - один ко многим.
@@ -286,7 +286,7 @@ Entities:
 24. **Связь пункт запроса-модуль.** Пункт запроса содержит один модуль. Тип связи - один к одному.
 25. **Связь поставляемый модуль-модуль.** Поставляемый модуль содержит один модуль. Тип связи многие к одному.
 
-## Модель данных в Sybase PowerDesigner
+## <a name = "model"> </a> Model
 ![Пользовательская часть](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/User.PNG)
 ![Провайдерская часть](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/Provider.PNG)
 ![Платежи](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/Payment.PNG)
