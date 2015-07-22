@@ -55,8 +55,7 @@ It should be mentioned, that there is a type of pages available for **all types 
 - [shipping cart](#bucket)
 
 
-### <a name="auth"></a>
-Authorization / registration page
+### <a name="auth"></a>Authorization / registration page
 
 On this page there are two options to enter: to sign in and to sign up.
 If guest chooses the first option, than it is required to input login and password. After that user will see personal profile.
