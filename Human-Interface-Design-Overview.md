@@ -56,134 +56,156 @@ It should be mentioned, that there is a type of pages available for **all types 
 - [shipping cart](#bucket)
 
 
-### <a name="auth"></a>Страница авторизации/регистрации
-На данной странице предусмотрены две формы входа: залогиниться уже существующим пользователям и зарегистрироваться новым.
+### <a name="auth"></a>
+Authorization / registration page
 
-В случае выбора первого варианта требуется ввести логин и пароль, после чего осуществляется переход к профилю пользователя.
+On this page there are two options to enter: to sign in and to sign up.
+If guest chooses the first option, than it is required to input login and password. After that user will see personal profile.
 
-Во втором случае требуется заполнить форму регистрации, введя информацию, требуемую для заполнения профиля (имя, фамилия, логин, пароль и пр.)
+In the second case you need to fill  the registration form with the requested information (name, login, password, etc.).
+It should be mentioned that this type of signing up registrates only customers. Administrator adds other types of users in the system by himself.
 
-Следует отметить, что таким образом зарегистрировать можно только обычного пользователя. Остальные виды пользователей добавляются мануально в БД (администрирование?).
+After that user will see his personal profile too.
 
-Далее также осуществляется переход к профилю пользователя.
+### <a name="company_profile"></a>Company profile
 
-### <a name="company_profile"></a>Профиль компании
-Профиль компании включает в себя личную информацию о компании и набор элементов, ссылающихся на доступные компании сервисы: страницу администрирования заказов, каталог модулей, каталог товаров, список поставщиков, страница  управления акциями, бонусной схемой и схемами расчета.
-
-### <a name="order_list"></a>Страница администрирования заказов 
-Отображает перечень пришедших на выполнение заказов, дает возможность развернуть каждый заказ, для просмотра списка товаров. 
-
-Также дает возможность проверить наличие модулей для наполнения заказа и:
-
-- выставить заказу статус "выполняется" в случае отсутствия модулей с одновременным отправлением заявки поставщику
-
-- либо выполнить заказ и списать со склада соответствующие модули
-
-### <a name="module_list"></a>Каталог модулей
-Отображает список модулей с их изображениями и количеством элементов в наличии. 
-
-В случае отсутствия на складе отображается надпись "Нет в наличии" и есть возможность путем клика по соответствующей кнопке заказать указанное количество от поставщика путем перехода на страницу оформления заявки.
-
-После этого для модуля отображается приблизительная дата поставки.
-
-### <a name="product_catalog"></a>Каталог товаров
-Представляет собой список с изображениями товаров, под каждым из которых имеется кнопка "Добавить в корзину", осуществляющая соответствующее действие. 
-
-Каждый элемент при клике переводит на страницу с информацией о товаре.
-
-### <a name="request_page_company"></a>Страница оформления заявки поставщику
-Позволяет добавлять модули, ввести для каждого количество, выбрать поставщика и отправить заявку на выполнение.
-
-В случае перехода из каталога модулей, по умолчанию добавлен один элемент соответствующего модуля. Требуется лишь ввести количество и указать поставщика.
-
-При запросе от компании для выполнения конкретного заказа, в форме для каждого из требуемых модулей требуется указать лишь поставщиков.
+Company profile includes personal information about the company and the set of 
+elements that refer to the company's services: page of orders management, list of provider, catalog of modules, catalog of products.
 
 
-### <a name="supplier_info"></a>Список поставщиков с информацией о них
-Представляет собой список поставщиков, для каждого из которых указано название и перечень поставляемых модулей.
+### <a name="order_list"></a>Orders management page
 
-Есть возможность оформить заявку путем клика на соответствующую кнопку для каждого поставщика.
+This page shows a list of incoming orders and gives an opportunity to expand each order to watch order units.
 
-### <a name="provider_profile"></a>Профиль поставщика
-Профиль компании включает в себя личную информацию о поставщике и набор элементов, ссылающихся на доступные ему сервисы: перечень поставляемых модулей, страницу управления заявками на выполнение и страницу управления отчетами.
+It also provides abilities to check presence of modules required to fill an order and:
+- change order status to "in progress" if modules are abcent
+ right now. This action also causes sending  of request  to the provider at the same time.
+- execute order and delete corresponding modules from the storage.
 
-### <a name="request_page"></a>Страница управления заявками на выполнение
-Представляет собой список  заявок, каждую из которых можно выполнить путем ввода даты прибытия, стоимости поставки и клика на соответствующую кнопку.
 
-Автоматически оформляется путевой лист и отчет добавляется в базу.
+### <a name="module_list"></a>Catalog of modules
 
-### <a name="reports"></a>Страница управления отчетами
-Представляет собой список отчетов, при нажатии на каждый из которых, можно просмотреть более подробную информацию.
+It displays a list of modules with their images and the number of items in storage.
 
-Также предоставляет возможность рассчитать прибыль путем нажатия соответствующей кнопки.
+In case of the absence of items in storage,  it displays "Not available" notion and it 
+is possible  to order items by entering a numder and clicking on the appropriate button.
 
-### <a name="modules"></a>Страницы управления перечнем поставляемых товаров
-Представляет собой редактируемый список, в который можно добавить новый элемент, выбрав из перечня доступных вид модуля и указав его себестоимость и наценку. 
+After that, inscriprtion displays the approximate date of delivery near the module description.
 
-Также можно удалять элементы.
+### <a name="product_catalog"></a>Catalog of products
 
-### <a name="report"></a>Страницы с информацией по каждому отчету
-Включает дату поставки и прибытия, себестоимости товаров, наценки и путевой лист.
+Is a list of products with images. Each product item has a button "Add to cart".
 
-### <a name="reports"></a>Страница управления отчетами
-Представляет собой список отчетов. Путем клика можно перейти на страницы с информацией о каждом.
+Each element is clickable. Click action causes  product info page opening.
 
-Также имеется функция расчета прибыли путем ввода дат периода и клика на соответствующую кнопку.
 
-### <a name="user_profile"></a>Личный профиль
-Включает в себя введенную информацию и и набор элементов, ссылающихся на доступные ему сервисы: список заказов, каталог товаров и корзину.
 
-### <a name="orders_user"></a>Список заказов
-Представляет собой список оформленных заказов с указанием статусов их выполнения.
+### <a name="request_page_company"></a>Reply registration page
 
-Имеется возможность переходы на страницы с информацией о каждом.
+It allows you to add modules, enter number of item to each of them , choose a provider and submit a reply.
+
+In the case if you came on this page from catalog of modules, module will be already chosen by default. It will be required only to enter the number of items and to specify a provider.
+
+In the case if you came on this page from order management page, you need to choose only a provider.
+
+
+### <a name="supplier_info"></a>List of providers
+
+Page displays a  list of providers. Each of them contains name and a list of provided modules.
+
+It is possible to make a reply to any provider by clicking the appropriate button near provider's descritpion.
+
+### <a name="provider_profile"></a>Provider's Profile
+
+Provider's profile includes personal information  and the set of elements that refer to  services available to them: a list of provided modules, 
+replies management page and reports management page.
+
+### <a name="request_page"></a>Replies management page
+
+Shows a  list of replies. Each of them can be executed by entering the date of arrival, the cost of delivery and clicking on the appropriate button.
+
+
+
+### <a name="reports"></a>Reports management page
+
+On this page provider user can watch reports about all delivered shipments. To form the report provider should enter period about which he wants to know something.
+He will see info about all delivered shipments and a sum of profit provider gained.
+
+### <a name="modules"></a>List of provided modules
+
+Represents a list of modules. Provider user can customize it by adding and deleting items. 
+When you add module, you should input its cost and choose a type.
+
+You can also delete items.
+
+### <a name="reports"></a>Reports management page
+
+On this page provider user can watch reports about delivered shipments. To form the report provider should enter period dates.
+He will see info about all delivered shipments and a sum of profit he gained.
+
+### <a name="user_profile"></a>Personal profile
+
+It includes personal information and a set of elements that refer to the services available for a user: a list of orders, product catalog and a shopping cart.
+
+
+### <a name="orders_user"></a>List of orders
+
+Shows a list of registered orders with the status of their execution.
+
+You expand each element to watch info about each of them.
+
 
 ### <a name="order_info"></a>Информация о заказе
 Указан перечень товаров с указанием количества и статусом выполнения в связи с наличием/ отсутствием на складе требуемых модулей.
 
-### <a name="product_info"></a> Информация о товаре
-Указано изображение товаров, перечень составляющих модулей, цена, скидка и список отзывов.
+### <a name="product_info"></a> Product Information
 
-Есть возможность добавить свой отзыв.
+Contains product info, the list of modules, the price, discount and a list of feedbacks.
+
+It is possible to add your feedback.
+
 
 ### <a name="bucket"></a>Корзина
-Перечень добавленных товаров с указанием количества и суммой. Есть возможность удалить элемент и оформить заказ.
+Shows a  list of chosen products, their number and total price. It is possible to remove an item and register your order.
 
-### <a name="product_catalog_management"></a>Страница управления каталогом товаров
+### <a name="product_catalog_management"></a>Product catalog management page
 
-Представляет собой редактируемый список товаров с информацией о них.
+Displays a list of products with information about them.
 
-Администратор имеет право добавлять и удалять товары из базы данных.
+The administrator has the right to add or remove items from the database.
 
-В случае клика по кнопке "Добавить" появится всплывающее окно с полями, в которые требуется внести информацию о товаре.
+When he clicks on "Add" button, pop up shows up with fields in which is possible to enter info about the product.
 
-В случае клика по кнопке удалить рядом с описанием товара появится всплывающее окно с запросом подтверждения операции.
+In the case of a clicking "Delete" button pop up asks you to confirm the operation.
 
 
-### <a name="sales_management"></a>Страница управления акциями на товары
+### <a name="sales_management"></a>Sales managment page
 
-Представляет собой перечень акций с информацией о каждой (время до окончания, перечень товаров, размер скидки).
+Displays a list of sales with the information about each of them (time until it ends, the list of products, the amount of discount).
 
-Есть возможность добавить новую акцию или удалить одну из действующих.
+It is possible to add a new sale, or remove one of the existing ones.
 
-### <a name="bonus_management"></a>Страница управления бонусной схемой
+### <a name="bonus_management"></a>Bonuses management page
 
-Представляет собой перечень бонусов с информацией о каждом (накопленная сумма покупок пользователя, размер скидки).
+Displays a listo f bonuses with information about each of then (sum of products bought by customer, the size of the discount).
 
-Есть возможность добавить новый бонус или удалить один из действующих.
+It is possible to add a new bonus or remove one of the existing ones.
 
-### <a name="payment_scheme_management"></a>Страница управления схемами расчета
 
-Представляет собой перечень схем расчета с информацией о каждом (срок, периодичность).
+### <a name="payment_scheme_management"></a>Payment schemes management page
 
-Есть возможность добавить новую схему или удалить одну из действующих.
+Displays a list of of schemes for calculating the information for payment contract (time, cycle, percent).
 
-### <a name="feedback_management"></a>Страница управления отзывами
-На странице отображается список всех отзывов, оставленных в системе, упорядоченный по времени.
+It is possible to add a new scheme or delete one of the existing ones.
 
-У администратора имеется возможность удалить любой из них.
+### <a name="feedback_management"></a>Feedback managment page
 
-### <a name="user_managment"></a>Страница администрирования пользователей
-На странице отображается список всех пользователей в системе.
+The page displays a list of all the feedbacks left in the system, ordered by time.
 
-Администратор может изменять роль пользователя на любую из перечня.
+The administrator has the ability to remove any of them.
+
+### <a name="user_managment"></a>User administration page
+
+The page displays a list of all users in the system.
+
+Administrator can change the role to any user from the list.
