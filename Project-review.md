@@ -1,7 +1,7 @@
 # Welcome to the furniture store Wiki!
 
 
-This project is a realization of a store for a company that does furniture assembling.
+This project is  realization of a store for a company that does furniture assembling.
 
 Our team's taske to do a research of the problem from the perspective of **three stakeholders**: _a company, a customer and a provider of furniture details._
 
