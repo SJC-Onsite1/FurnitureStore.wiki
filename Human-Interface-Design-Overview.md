@@ -47,12 +47,6 @@ It should be mentioned, that there is a type of pages available for **all types 
 - [reports management page](#reports)
 - [list of provided modules](#modules)
 
-Pages available for customers:
--personal profile
--list of orders
-- order info pages
-- catalog of products
-- products info pages
 ### <a name="user_pages"></a>Pages available for customers:
 - [personal profile](#user_profile)
 - [list of orders](#orders_user)
