@@ -202,7 +202,7 @@ The page displays a list of all the feedbacks left in the system, ordered by tim
 
 The administrator has the ability to remove any of them.
 
-### <a name="user_managment"></a>Users administration page
+### <a name="user_managment"></a>Users management page
 
 The page displays a list of all users in the system.
 
