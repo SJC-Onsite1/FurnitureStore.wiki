@@ -1,7 +1,7 @@
-# Welcome to the Furniture Store wiki!
+# Welcome to the furniture store Wiki!
 
 
-The project is a realization of a store for a company that does furniture assembling.
+This project is a realization of a store for a company that does furniture assembling.
 
 Our team's taske to do a research of the problem from the perspective of **three stakeholders**: _a company, a customer and a provider of furniture details._
 
@@ -15,7 +15,7 @@ The project involves the use of following **technologies**:
  - Maven;
  - DHTML;
 
-The solution provided by development group **Onsite-1 SJC-2015**:
+The solution is provided by development group **Onsite-1 SJC-2015**:
 
  - Maxim Sorokin
  - Vitaly Zanevsky
