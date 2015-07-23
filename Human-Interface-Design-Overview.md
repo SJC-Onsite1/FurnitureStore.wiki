@@ -107,7 +107,6 @@ Each element is clickable. Click action causes  product info page opening.
 
 ![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/products%20company.JPG)
 ![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/catalog1.JPG)
-![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/product%20info.JPG)
 ### <a name="request_page_company"></a>Request registration page
 
 It allows you to add modules, enter number of item to each of them , choose a provider and submit a reply.
@@ -140,6 +139,8 @@ Shows a  list of requests. Each of them can be executed by entering the date of 
 On this page provider user can watch reports about all delivered shipments. To form the report provider should enter period about which he wants to know something.
 He will see info about all delivered shipments and a sum of profit provider gained.
 
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/reports%20management.JPG)
+
 ### <a name="modules"></a>List of provided modules
 
 Represents a list of modules. Provider user can customize it by adding and deleting items. 
@@ -147,15 +148,13 @@ When you add module, you should input its cost and choose a type.
 
 You can also delete items.
 
-### <a name="reports"></a>Reports management page
-
-On this page provider user can watch reports about delivered shipments. To form the report provider should enter period dates.
-He will see info about all delivered shipments and a sum of profit he gained.
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/provided%20modules.JPG)
 
 ### <a name="user_profile"></a>Personal profile
 
-It includes personal information and a set of elements that refer to the services available for a user: a list of orders, product catalog and a shopping cart.
+It includes personal information and a set of elements that refer to the services available for a customer: a list of orders, product catalog and a shopping cart.
 
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/Customer%20profile.JPG)
 
 ### <a name="orders_user"></a>List of orders
 
@@ -163,7 +162,7 @@ Shows a list of registered orders with the status of their execution.
 
 You expand each element to watch info about each of them.
 
-
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/order%20management.JPG)
 
 
 ### <a name="product_info"></a> Product Information
@@ -172,10 +171,11 @@ Contains product info, the list of modules, the price, discount and a list of fe
 
 It is possible to add your feedback.
 
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/product%20info.JPG)
 
-### <a name="bucket"></a>Shipping cart
+### <a name="bucket"></a>Shopping cart
 Shows a  list of chosen products, their number and total price. It is possible to remove an item and register your order.
-
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/shopping%20cart.JPG)
 ### <a name="product_catalog_management"></a>Product catalog management page
 
 Displays a list of products with information about them.
@@ -217,3 +217,5 @@ The administrator has the ability to remove any of them.
 The page displays a list of all users in the system.
 
 Administrator can change the role to any user from the list.
+
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/management%20page%20template.JPG)
