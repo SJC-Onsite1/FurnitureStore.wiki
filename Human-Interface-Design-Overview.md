@@ -131,7 +131,7 @@ replies management page and reports management page.
 
 Shows a  list of requests. Each of them can be executed by entering the date of arrival, the cost of delivery and clicking on the appropriate button.
 
-https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/requests%20management.JPG
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/requests%20management.JPG)
 
 ### <a name="reports"></a>Reports management page
 
