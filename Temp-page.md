@@ -270,11 +270,11 @@ Attributes:
 ## <a name = "relations"> </a> Table Relationships
 
 1. **Relation Provider-Request.** To provider may be sent several requests. Relation type - one to many.
-2. **Relation Provider-груз.** Провайдер может формировать несколько грузов. Relation type - one to many.
-3. **Relation провайдер-модуль.** Провайдер может иметь поставлять несколько типов модулей. Relation type - one to many.
-4. **Relation груз-поставляемый модуль.** Груз состоит из одного или более разных поставляемых модулей. Relation type - one to many.
-5. **Relation груз-путевой груз.** Груз имеет один путевой лист. Relation type - one to one.
-6. **Relation запрос-пункт запроса.** Запрос имеет один или более разных пунктов запроса. Relation type - one to many.
+2. **Relation Provider-Shipment.** The provider can generate several shipment. Relation type - one to many.
+3. **Relation Provider-module.** The provider may have to supply several types of modules. Relation type - one to many.
+4. **Relation Shipment-ShipmentUnit.** The shipment consists of one or more different shipment unit. Relation type - one to many.
+5. **Relation Shipment-Waybill.** Shipment has one waybill. Relation type - one to one.
+6. **Relation Request-RequestUnit.** Request has one or more different request unit. Relation type - one to many.
 7. **Relation пользователь-роль пользователя.** Пользователь имеет одну роль. Relation type - many to one.
 8. **Relation пользователь-персональная скидка пользователя.** Пользователь может иметь одну персональную скидку. Тип связи - многие к одному.
 9. **Связь пользователь-заказ.** Пользователь может иметь несколько заказ. Тип связи - один ко многим.
