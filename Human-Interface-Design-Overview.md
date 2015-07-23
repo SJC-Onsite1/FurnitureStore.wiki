@@ -106,6 +106,8 @@ Is a list of products with images. Each product item has a button "Add to cart".
 Each element is clickable. Click action causes  product info page opening.
 
 ![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/products%20company.JPG)
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/catalog1.JPG)
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/product%20info.JPG)
 ### <a name="request_page_company"></a>Request registration page
 
 It allows you to add modules, enter number of item to each of them , choose a provider and submit a reply.
