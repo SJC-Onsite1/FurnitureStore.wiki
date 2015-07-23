@@ -114,12 +114,12 @@ Attributes:
 **Total value of purchases** - minimum total cost of purchases for receiving the personal discount.<br/>
 **Percentage discount** - discount percentage for the user for any types of products.<br/>
 
-### Общая скидка на товар (Sale)
-Атрибуты:
-* Идентификатор скидки (SaleId): Integer
-* Начало скидки (StartTime): Date
-* Конец скидки (EndTime): Date
-* Процент скидки (PercentageSale): Decimal
+### General discount (Sale)
+Attributes:
+* General discount identifier (SaleId): Integer
+* Start time (StartTime): Date
+* End time (EndTime): Date
+* General discount percentage (PercentageSale): Decimal
 
 **Идентификатор скидки** - уникальное значение для каждой скидки на товар в рамках системы.<br/>
 **Начало скидки** - Время начала действия скидки. Учитывается при оформлении заказа по его времени.<br/>
