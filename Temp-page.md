@@ -172,10 +172,10 @@ Attributes:
 * Product cost (ProductCost): Decimal
 * Margin (MarginCoefficient): Decimal
 
-**Идентификатор товара** - уникальное значение для каждого товара в рамках системы.<br/>
-**Название товара** - уникальное символьное значение для каждого товара в рамках системы.<br/>
-**Цена товара** - предположительная цена готового товара.<br/>
-**Наценка на товар** - наценка на товар делаемая производителем товара при продаже.<br/>
+**Product identifier** - unique identifier for each product within the system.<br/>
+**Product name** - unique symbolic identifier for each product within the system.<br/>
+**Product cost** - presumably the price of the finished product.<br/>
+**Margin** - margin on products. Produced by company.<br/>
 
 ### Шаблон товара (ProductTemplate)
 Атрибуты:
