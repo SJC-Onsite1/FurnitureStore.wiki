@@ -143,7 +143,7 @@ Attributes:
 
 **Payment scheme identifier** - unique identifier for each payment scheme within the system.<br/>
 **Payment period** - period for which payment is extended for the purchase.<br/>
-**Penalty** - penalties for failure to pay on time.<br/>
+**Penalty** - penalties for payment delay.<br/>
 **Frequency of payments** - frequency of payment of the order under the contract.<br/>
 **Interest rate** - is the rate at which interest is paid by customers.<br/>
 
