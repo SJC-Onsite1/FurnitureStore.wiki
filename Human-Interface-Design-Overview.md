@@ -70,18 +70,21 @@ After that user will see his personal profile too.
 
 ### <a name="company_profile"></a>Company profile
 
-Company profile includes personal information about the company and the set of 
+Company profile includes personal information of user, including some log messages, and the set of 
 elements that refer to the company's services: page of orders management, list of provider, catalog of modules, catalog of products.
-
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/company%20user%20profile.JPG)
 
 ### <a name="order_list"></a>Orders management page
 
-This page shows a list of incoming orders and gives an opportunity to expand each order to watch order units.
+This page shows a list of incoming orders and gives an opportunity to expand each order to watch order info.
 
 It also provides abilities to check presence of modules required to fill an order and:
-- change order status to "in progress" if modules are abcent
+- show status "no modules" and give user the ability to make a request if modules
+- set date, when the order will be ready, and change order status to "in progress" if modules are present
  right now. This action also causes sending  of request  to the provider at the same time.
-- execute order and delete corresponding modules from the storage.
+- when the order is ready, change status on "Done".
+
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/order%20management.JPG)
 
 
 ### <a name="module_list"></a>Catalog of modules
