@@ -43,7 +43,7 @@ This section describes in detail the entities of the database model. Characteris
 Description attribute format:
 *  _**The name of the attribute in the database**_:  _**Data Type**_
 
-### User
+### User (User)
 Attributes:
 * User identifier (UserId): Integer
 * User login (Login): VarChar(50)
@@ -58,7 +58,8 @@ Attributes:
 **User name** - user name entered at registration.<br/>
 **User surname** - user surname entered at registration.<br/>
 **Electronic mail* - e-mail which can used for communication with a user.<br/>
-### Role
+
+### Role (Role)
 Attributes:
 * Role identifier (RoleId): Integer
 * Role name (RoleName): VarChar(50)<br/>
@@ -66,7 +67,7 @@ Attributes:
 **Role identifier** - unique identifier for each user's role within the system.<br/>
 **Role name** - unique symbolic identifier for each user's role within the system.<br/>
 
-### Order
+### Order (Order)
 Attributes:
 * Order identifier (OrderId): Integer
 * Order date (OrderDate): Date
@@ -92,7 +93,7 @@ Attributes:
 **Order status identifier** - unique identifier for each order status within the system.<br/>
 **Status name** - unique symbolic identifier for each order status within the system.<br/>
 
-### Отзыв (Feedback)
+### Feedback (Feedback)
 Attributes:
 * Feedback identifier (FeedbackId): Integer
 * Feedback text (Text): VarChar(512)
@@ -121,26 +122,30 @@ Attributes:
 * End time (EndTime): Date
 * General discount percentage (PercentageSale): Decimal
 
-**Идентификатор скидки** - уникальное значение для каждой скидки на товар в рамках системы.<br/>
-**Начало скидки** - Время начала действия скидки. Учитывается при оформлении заказа по его времени.<br/>
-**Конец скидки** - Время окончания действия скидки. Учитается при оформлении заказа по его времени.<br/>
-**Процент скидки** - процент скидки, учитываемый в итоговой стоимости заказа.<br/>
+**General discount identifier** - unique identifier for each general discount within the system.<br/>
+**Start time** - start time for discount. Taken into account when ordering.<br/>
+**End time** - discount expiration time. Taken into account when ordering.<br/>
+**General discount percentage** - discount for a group of goods.<br/>
 
-### Контракт на оплату товара (PaymentContractId)
-Атрибуты:
-* Идентификатор контракта (PaymentContract): Integer
-* Переодичность (Cycle): Date
+### Payment contract (PaymentContractId)
+Attributes:
+* Payment contract identifier (PaymentContractId): Integer
 
-**Идентификатор** - уникальное значение для каждого котракта на оплату с пользователем в рамках системы.<br/>
-**Переодичность** - переодичность оплаты заказа в рамках котракта. Например: раз в неделю, раз в месяц и т.п.<br/>
+**Payment contract identifier** - unique identifier for each payment contract within the system.<br/>
 
-### Схема оплаты товара (PaymentScheme)
-Атрибуты:
-* Идентификатор схемы оплаты товара (PaymentSchemeId): Integer
-* Срок выплат (Term): Date
+### Payment scheme (PaymentScheme)
+Attributes:
+* Payment scheme identifier (PaymentSchemeId): Integer
+* Payment period (Term): Date
+* Penalty (Penalty): Decimal
+* Frequency of payments(Cycle): Date
+* Interest rate (InterestRate): Decimal
 
-**Идентификатор** - уникальное значение для каждой схемы оплаты товара в рамках системы.<br/>
-**Срок выплат** - срок на который растягивается выплата по покупке. Например: кредит на 2 года.<br/>
+**Payment scheme identifier** - unique identifier for each payment scheme within the system.<br/>
+**Payment period** - period for which payment is extended for the purchase.<br/>
+**Penalty** - .<br/>
+**Frequency of payments** - frequency of payment of the order under the contract.<br/>
+**Interest rate** - is the rate at which interest is paid by customers.<br/>
 
 ### Тип оплаты товара (PaymentType)
 Атрибуты:
