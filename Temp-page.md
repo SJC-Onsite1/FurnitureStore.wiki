@@ -161,16 +161,16 @@ Attributes:
 * Payment date (PaymentDate): Date
 * Payment sum (PaymentSum): Decimal
 
-**Payment identifier** - уникальное значение для каждого платежа в рамках системы.<br/>
-**Payment date** - время оплаты покупателем платежа в рамках контракта на оплату.<br/>
-**Payment sum** - денежные средства внесенный покупателем в рамках оплаты товара в рамках контракта.<br/>
+**Payment identifier** - unique identifier for each payment within the system.<br/>
+**Payment date** - time payment of the order under the contract.<br/>
+**Payment sum** - payment amount under the contract.<br/>
 
-### Товар (ProductCatalogUnit)
-Атрибуты:
-* Идентификатор товара (ProductCatalogUnitId): Integer
-* Название товара (ProductName): VarChar(50)
-* Цена товара (ProductCost): Decimal
-* Наценка на товар (MarginCoefficient): Decimal
+### Product (ProductCatalogUnit)
+Attributes:
+* Product identifier (ProductCatalogUnitId): Integer
+* Product name (ProductName): VarChar(50)
+* Product cost (ProductCost): Decimal
+* Margin (MarginCoefficient): Decimal
 
 **Идентификатор товара** - уникальное значение для каждого товара в рамках системы.<br/>
 **Название товара** - уникальное символьное значение для каждого товара в рамках системы.<br/>
