@@ -8,7 +8,7 @@ There are four following roles:
 - Site administrator
 - Provider
 
-In database each user has it's own role. If anonymous user signs up, he became a client by default.
+In database each user has it's own role. If anonymous user signs up, he becomes a customer by default.
 ## Client.
 Under the client we should understand a simple user, who becomes a buyer of some products in our shop.
 The client can perform different actions in system:
