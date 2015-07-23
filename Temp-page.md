@@ -277,12 +277,12 @@ Attributes:
 6. **Relation Request-RequestUnit.** Request has one or more different request unit. Relation type - one to many.
 7. **Relation User-Role.** The user have a single role. Relation type - many to one.
 8. **Relation User-Bonus.** The user can have one personal discount. Relation type - many to one.
-9. **Relation User-Order.** Пользователь может иметь несколько заказ. Relation type - one to many.
-10. **Relation Order-PaymentContract.** Заказ имеет один контракт на оплату. Relation type - one to one.
-11. **Relation PaymentContract-Payment.** Контракт на оплату товара предусматривает несколько платежей. Relation type - one to many.
-12. **Relation PaymentContract-PaymentScheme.** Контракт на оплату товара имеет одну схему оплаты. Relation type - many to one.
-13. **Relation PaymentScheme-PaymentType.** Схема оплаты имеет один тип оплат. Relation type - many to one.
-14. **Relation Order-OrderUnit.** Заказ может иметь несколько единиц заказа. Relation type - one to many.
+9. **Relation User-Order.** The user may make multiple orders. Relation type - one to many.
+10. **Relation Order-PaymentContract.** The order has a single contract payment. Relation type - one to one.
+11. **Relation PaymentContract-Payment.** The payment contract consists of multiple payments. Relation type - one to many.
+12. **Relation PaymentContract-PaymentScheme.** The payment contract provide a single payment scheme. Relation type - many to one.
+13. **Relation PaymentScheme-PaymentType.** Payment scheme have a single payment type. Relation type - many to one.
+14. **Relation Order-OrderUnit.** The order consists of multiple order units. Relation type - one to many.
 15. **Relation OrderUnit-Status.** Единица заказа имеет один статус в любой момент времени. Relation type - many to one.
 16. **Relation OrderUnit-ProductCatalogUnit.** Единица заказа имеет один товар. Relation type - many to one.
 17. **Relation ProductCatalogUnit-Sale.** Товар может иметь одну скидку. Relation type - many to one.
