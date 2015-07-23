@@ -1,4 +1,4 @@
-This section provides general description of **web pages**, that we plan to use in our project, and **navigation** between them.
+This section provides a general description of **web pages**, that we plan to use in our project, and **navigation** between them.
 
 There were defined **three types of users** in the system during the  process of decomposition: company user, provider user and customer. 
 
