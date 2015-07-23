@@ -97,39 +97,41 @@ is possible  to order items by entering a numder and clicking on the appropriate
 
 After that, inscriprtion displays the approximate date of delivery near the module description.
 
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/modules%20company.JPG)
+
 ### <a name="product_catalog"></a>Catalog of products
 
 Is a list of products with images. Each product item has a button "Add to cart".
 
 Each element is clickable. Click action causes  product info page opening.
 
-
-
-### <a name="request_page_company"></a>Reply registration page
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/products%20company.JPG)
+### <a name="request_page_company"></a>Request registration page
 
 It allows you to add modules, enter number of item to each of them , choose a provider and submit a reply.
 
 In the case if you came on this page from catalog of modules, module will be already chosen by default. It will be required only to enter the number of items and to specify a provider.
 
 In the case if you came on this page from order management page, you need to choose only a provider.
-
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/request%20form.JPG)
 
 ### <a name="supplier_info"></a>List of providers
 
 Page displays a  list of providers. Each of them contains name and a list of provided modules.
 
 It is possible to make a reply to any provider by clicking the appropriate button near provider's descritpion.
-
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/providers.JPG)
 ### <a name="provider_profile"></a>Provider's Profile
 
 Provider's profile includes personal information  and the set of elements that refer to  services available to them: a list of provided modules, 
 replies management page and reports management page.
 
-### <a name="request_page"></a>Replies management page
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/provider%20profile.JPG)
+### <a name="request_page"></a>Requests management page
 
-Shows a  list of replies. Each of them can be executed by entering the date of arrival, the cost of delivery and clicking on the appropriate button.
+Shows a  list of requests. Each of them can be executed by entering the date of arrival, the cost of delivery and clicking on the appropriate button.
 
-
+https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/requests%20management.JPG
 
 ### <a name="reports"></a>Reports management page
 
