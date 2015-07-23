@@ -219,3 +219,6 @@ The page displays a list of all users in the system.
 Administrator can change the role to any user from the list.
 
 ![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/management%20page%20template.JPG)
+
+## Use case diagram
+![](https://github.com/vviital/SCJ_Images/blob/master/Use%20Case.png)
