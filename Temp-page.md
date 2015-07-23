@@ -283,16 +283,16 @@ Attributes:
 12. **Relation PaymentContract-PaymentScheme.** The payment contract provide a single payment scheme. Relation type - many to one.
 13. **Relation PaymentScheme-PaymentType.** Payment scheme have a single payment type. Relation type - many to one.
 14. **Relation Order-OrderUnit.** The order consists of multiple order units. Relation type - one to many.
-15. **Relation OrderUnit-Status.** Единица заказа имеет один статус в любой момент времени. Relation type - many to one.
-16. **Relation OrderUnit-ProductCatalogUnit.** Единица заказа имеет один товар. Relation type - many to one.
-17. **Relation ProductCatalogUnit-Sale.** Товар может иметь одну скидку. Relation type - many to one.
-18. **Relation User-Feedback.** Пользователь может оставить несколько отзывов. Relation type - one to many.
-19. **Relation ProductCatalogUnit-Feedback.** Товар может иметь несколько отзывов. Relation type - one to many.
-20. **Relation ProductCatalogUnit-ProductTemplate.** Товар состоит из нескольких шаблонов товара (запчастей). Relation type - one to many.
-21. **Relation ProductTemplate-Module.** Шаблона товара состоит из одного модуля. Relation type - many to one.
-22. **Relation Module-StorageModuleUnit.** Модуль может находится только в одном месте на складе. Relation type - one to one.
-23. **Relation RequestUnit-Module.** Пункт запроса содержит один модуль. Relation type - one to one.
-24. **Relation ShipmentUnit-Module.** Поставляемый модуль содержит один модуль. Relation type - many to one.
+15. **Relation OrderUnit-Status.** Order unit have a single status at any time. Relation type - many to one.
+16. **Relation OrderUnit-ProductCatalogUnit.** Order unit consist of a single product. Relation type - many to one.
+17. **Relation ProductCatalogUnit-Sale.** Product may have a single discount. Relation type - many to one.
+18. **Relation User-Feedback.** User can leave some feedback. Relation type - one to many.
+19. **Relation ProductCatalogUnit-Feedback.** Product may have a several feedbacks. Relation type - one to many.
+20. **Relation ProductCatalogUnit-ProductTemplate.** Product consist of a multiple product template. Relation type - one to many.
+21. **Relation ProductTemplate-Module.** Product template represent a single module. Relation type - many to one.
+22. **Relation Module-StorageModuleUnit.** Module can be stored in only one location in the storage. Relation type - one to one.
+23. **Relation RequestUnit-Module.** Request unit represent a single module. Relation type - one to one.
+24. **Relation ShipmentUnit-Module.** Shipment unit represent a single module. Relation type - many to one.
 
 ## <a name = "model"> </a> Model
 ![Пользовательская часть](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/User.PNG)
