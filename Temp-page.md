@@ -275,24 +275,24 @@ Attributes:
 4. **Relation Shipment-ShipmentUnit.** The shipment consists of one or more different shipment unit. Relation type - one to many.
 5. **Relation Shipment-Waybill.** Shipment has one waybill. Relation type - one to one.
 6. **Relation Request-RequestUnit.** Request has one or more different request unit. Relation type - one to many.
-7. **Relation пользователь-роль пользователя.** Пользователь имеет одну роль. Relation type - many to one.
-8. **Relation пользователь-персональная скидка пользователя.** Пользователь может иметь одну персональную скидку. Тип связи - многие к одному.
-9. **Связь пользователь-заказ.** Пользователь может иметь несколько заказ. Тип связи - один ко многим.
-10. **Связь заказ-контракт на оплату товара.** Заказ имеет один контракт на оплату. Тип связи - один к одному.
-11. **Связь контракт на оплату товара-платеж.** Контракт на оплату товара предусматривает несколько платежей. Тип связи - один ко многим.
-12. **Связь контракт на оплату товара-схема оплаты товара.** Контракт на оплату товара имеет одну схему оплаты. Тип связи - многие к одному.
-13. **Связь схема оплаты-тип оплаты.** Схема оплаты имеет один тип оплат. Тип связи - многие к одному.
-14. **Связь заказ-единицы заказа.** Заказ может иметь несколько единиц заказа. Тип связи - один ко многим.
-15. **Связь единица заказа-статус заказа.** Единица заказа имеет один статус в любой момент времени. Тип святи - многие к одному.
-16. **Связь единица заказа-товар.** Единица заказа имеет один товар. Тип связи - многие к одному.
-17. **Связь товар-скидка.** Товар может иметь одну скидку. Тип связи - многие к одному.
-18. **Связь польватель-отзыв.** Пользователь может оставить несколько отзывов. Тип связи - один ко многим.
-19. **Связь товар-отзыв.** Товар может иметь несколько отзывов. Тип связи - один ко многим.
-20. **Связь товар-шаблон товара.** Товар состоит из нескольких шаблонов товара (запчастей). Тип связи - один ко многим.
-21. **Связь шаблон товара-модуль.** Шаблона товара состоит из одного модуля. Тип связи - многие к одному.
-22. **Связь модуль-склад модулей.** Модуль может находится только в одном месте на складе. Тип связи - один к одному.
-23. **Связь пункт запроса-модуль.** Пункт запроса содержит один модуль. Тип связи - один к одному.
-24. **Связь поставляемый модуль-модуль.** Поставляемый модуль содержит один модуль. Тип связи многие к одному.
+7. **Relation User-Role.** The user have a single role. Relation type - many to one.
+8. **Relation User-Bonus.** The user can have one personal discount. Relation type - many to one.
+9. **Relation User-Order.** Пользователь может иметь несколько заказ. Relation type - one to many.
+10. **Relation Order-PaymentContract.** Заказ имеет один контракт на оплату. Relation type - one to one.
+11. **Relation PaymentContract-Payment.** Контракт на оплату товара предусматривает несколько платежей. Relation type - one to many.
+12. **Relation PaymentContract-PaymentScheme.** Контракт на оплату товара имеет одну схему оплаты. Relation type - many to one.
+13. **Relation PaymentScheme-PaymentType.** Схема оплаты имеет один тип оплат. Relation type - many to one.
+14. **Relation Order-OrderUnit.** Заказ может иметь несколько единиц заказа. Relation type - one to many.
+15. **Relation OrderUnit-Status.** Единица заказа имеет один статус в любой момент времени. Relation type - many to one.
+16. **Relation OrderUnit-ProductCatalogUnit.** Единица заказа имеет один товар. Relation type - many to one.
+17. **Relation ProductCatalogUnit-Sale.** Товар может иметь одну скидку. Relation type - many to one.
+18. **Relation User-Feedback.** Пользователь может оставить несколько отзывов. Relation type - one to many.
+19. **Relation ProductCatalogUnit-Feedback.** Товар может иметь несколько отзывов. Relation type - one to many.
+20. **Relation ProductCatalogUnit-ProductTemplate.** Товар состоит из нескольких шаблонов товара (запчастей). Relation type - one to many.
+21. **Relation ProductTemplate-Module.** Шаблона товара состоит из одного модуля. Relation type - many to one.
+22. **Relation Module-StorageModuleUnit.** Модуль может находится только в одном месте на складе. Relation type - one to one.
+23. **Relation RequestUnit-Module.** Пункт запроса содержит один модуль. Relation type - one to one.
+24. **Relation ShipmentUnit-Module.** Поставляемый модуль содержит один модуль. Relation type - many to one.
 
 ## <a name = "model"> </a> Model
 ![Пользовательская часть](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/User.PNG)
