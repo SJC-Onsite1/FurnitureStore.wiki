@@ -295,6 +295,6 @@ Attributes:
 24. **Relation ShipmentUnit-Module.** Shipment unit represent a single module. Relation type - many to one.
 
 ## <a name = "model"> </a> Model
-![Пользовательская часть](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/User.PNG)
-![Провайдерская часть](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/Provider.PNG)
-![Платежи](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/Payment.PNG)
+![Пользовательская часть](https://github.com/vviital/SCJ_Images/blob/master/User.PNG)
+![Провайдерская часть](https://github.com/vviital/SCJ_Images/blob/master/Provider.PNG)
+![Платежи](https://github.com/vviital/SCJ_Images/blob/master/Payment.PNG)
