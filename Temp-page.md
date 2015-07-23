@@ -34,7 +34,7 @@ Entities:
  * [CargoUnit]()
  * [StorageModuleUnit]()
 
-## <a name = "entities_desc"> </a> Описание основных сущностей
+## <a name = "entities_desc"> </a> Entities description
 This section describes in detail the entities of the database model. Characteristics of entities is represented in the following form:
 * Title
 * Data Type
@@ -43,47 +43,49 @@ This section describes in detail the entities of the database model. Characteris
 Description attribute format:
 *  _**The name of the attribute in the database**_:  _**Data Type**_
 
-### Пользователь (User)
-Атрибуты:
+### User
+Attributes:
 * User identifier (UserId): Integer
 * User login (Login): VarChar(50)
 * User password (Password): VarChar(50)
-* User Name (Name): VarChar(50)
+* User name (Name): VarChar(50)
 * User surname (Surname): VarChar(50)
 * Electronic mail (Email): VarChar(50)<br/>
 
-**User identifier** - unique identifier for each user in the system.<br/>
-User login - unique symbolic identifier to each user within the system.<br/>
-User password  - a string of characters used for user authentication to prove identity.<br/>
-**Имя пользователя** - имя пользователя вводимое при регистрации.<br/>
-**Фамилия пользователя** - фамилия пользователя вводимое при регистраци.<br/>
-**Адрес электронной почты** - адрес электронной почты пользователя по средством которого с ним возможна связь.<br/>
-### Роль (Role)
-Атрибуты:
-* Идентификатор роли (RoleId): Integer
-* Название роли (RoleName): VarChar(50)<br/>
+**User identifier** - unique identifier for each user within the system.<br/>
+**User login** - unique symbolic identifier for each user within the system.<br/>
+**User password**  - a string of characters used for user authentication to prove identity.<br/>
+**User name** - user name entered at registration.<br/>
+**User surname** - user surname entered at registration.<br/>
+**Electronic mail* - e-mail which can used for communication with a user.<br/>
+### Role
+Attributes:
+* Role identifier (RoleId): Integer
+* Role name (RoleName): VarChar(50)<br/>
 
-**Идентификатор роли** - уникальное значение для каждой роли пользователя в рамках системы.<br/>
-**Название роли** - уникальное символьное значениядля каждой роли пользователя в рамках системы.<br/>
-### Заказ (Order)
-Атрибуты:
-* Идентификатор заказа (OrderId): Integer
-* Дата заказа (OrderDate): Date
-* Дата выполнения заказа (ExecutionDate): Date
+**Role identifier** - unique identifier for each user's role within the system.<br/>
+**Role name** - unique symbolic identifier for each user's role within the system.<br/>
 
-**Идентификатор заказа** - уникальное значение для каждого заказа пользователя в рамках системы.<br/>
-**Дата заказа** - время регистрации заказа системой, на основании этого время применяются скидки в акциях.<br/>
-**Дата выполнения заказа** - время выполнения заказа, зарегистрированное в системы, после этого времени возможна оплата пользователем заказа.<br/>
+### Order
+Attributes:
+* Order identifier (OrderId): Integer
+* Order date (OrderDate): Date
+* Date of order execution (ExecutionDate): Date
 
-### Единица заказа (OrderUnit)
-Атрибуты:
-* Идентификатор единицы заказа (OrderUnitId): Integer
-* Цена единицы заказа (OrderUnitCost): Integer
+**Order identifier** - unique identifier for each user's order within the system.<br/>
+**Order date** - registration time of the order in system.<br/>
+**Date of order execution** - execution time of the order in system.<br/>
 
-**Идентификатор единицы заказа** - уникальное значение для каждой единицы заказа пользователя в рамках системы.<br/>
-**Цена единицы заказа** - стоимость товара (еденицы заказа). Данное поле вычисляется один раз при оформлении заказа и остается неизменным все оставшееся время и не зависит от возможных изменений цен на товары.<br/>
-### Статус заказа (Status)
-Атрибуты:
+### Order unit (OrderUnit)
+Attributes:
+* Order unit identifier (OrderUnitId): Integer
+* Order unit cost (OrderUnitCost): Integer
+
+**Order unit identifier** - unique identifier for each order unit within the system.<br/>
+**Order unit cost** - cost of goods (order unit). This field is evaluated once during the ordering process and remains unchanged rest of time.<br/>
+
+### Order status (Status)
+Attributes:
 * Идентификатор статуса заказа (StatusId): Integer
 * Название статуса (StatusName): VarChar(50)<br/>
 
@@ -91,7 +93,7 @@ User password  - a string of characters used for user authentication to prove id
 **Название статуса заказа** - уникальное значение для каждого статуса заказа пользователя в рамках системы.<br/>
 
 ### Отзыв (Feedback)
-Атрибуты:
+Attributes:
 * Идентификатор отзыва (FeedbackId): Integer
 * Текст отзыва (Text): VarChar(512)
 * Дата отзыва (FeedbackDate): Date
