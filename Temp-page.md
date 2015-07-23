@@ -11,37 +11,37 @@ The CASE-tool Sybase PowerDesigner 16.5.0.3982. was used to create a database mo
 ## <a name ="entities"> </a> Entities
 All entities names corresponds to the names of tables in the database.
 Entities:
- * [User](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-user)
- * [Role](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A0%D0%BE%D0%BB%D1%8C-role)
- * [Order](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%97%D0%B0%D0%BA%D0%B0%D0%B7-order)
- * [OrderUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%95%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D0%B0-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0-orderunit)
- * [Status](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0-status)
- * [Feedback](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9E%D1%82%D0%B7%D1%8B%D0%B2-feedback)
- * [Bonus](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%81%D0%BA%D0%B8%D0%B4%D0%BA%D0%B0-bonus)
- * [Sale](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9E%D0%B1%D1%89%D0%B0%D1%8F-%D1%81%D0%BA%D0%B8%D0%B4%D0%BA%D0%B0-%D0%BD%D0%B0-%D1%82%D0%BE%D0%B2%D0%B0%D1%80-sale)
- * [PaymentContract](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82-%D0%BD%D0%B0-%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%83-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-paymentcontractid)
- * [PaymentScheme](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%8B-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-paymentscheme)
- * [PaymentType](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A2%D0%B8%D0%BF-%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%8B-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-paymenttype)
- * [Payment](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6-payment)
- * [ProductCatalogUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A2%D0%BE%D0%B2%D0%B0%D1%80-productcatalogunit)
- * [ProductTemplate](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-producttemplate)
- * [Module](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8-module)
- * [Provider](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80-provider)
- * [Request](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D1%83-request)
- * [RequestUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D1%83%D0%BD%D0%BA%D1%82-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0-requestunit)
- * [Cargo](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%93%D1%80%D1%83%D0%B7-cargo)
- * [WayBill](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D1%83%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BB%D0%B8%D1%81%D1%82-waybill)
- * [CargoUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D0%BC%D1%8B%D0%B9-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-cargounit)
- * [StorageModuleUnit](https://github.com/SJC-Onsite1/FurnitureStore/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85#%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9-storagemoduleunit)
+ * [User]()
+ * [Role]()
+ * [Order]()
+ * [OrderUnit]()
+ * [Status]()
+ * [Feedback]()
+ * [Bonus]()
+ * [Sale]()
+ * [PaymentContract]()
+ * [PaymentScheme]()
+ * [PaymentType]()
+ * [Payment]()
+ * [ProductCatalogUnit]()
+ * [ProductTemplate]()
+ * [Module]()
+ * [Provider]()
+ * [Request]()
+ * [RequestUnit]()
+ * [Cargo]()
+ * [WayBill]()
+ * [CargoUnit]()
+ * [StorageModuleUnit]()
 
 ## <a name = "entities_desc"> </a> Описание основных сущностей
-В данном разделе подробно описаны сущности модели данных. Дана характеристика каждого атрибута сущности:
-* Название
-* Тип данных
-* Семантическое значения
+This section describes in detail the entities of the database model. Characteristics of entities is represented in the following form:
+* Title
+* Data Type
+* Semantic values
 
-Формат описание атрибута:
-* _**Русское название атрибута**_ (_**Название атрибута в базе данных**_): _**Тип данных**_
+Description attribute format:
+* _** The name of the attribute in the database **_  Data Type
 
 ### Пользователь (User)
 Атрибуты:
