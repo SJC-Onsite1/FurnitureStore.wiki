@@ -41,20 +41,20 @@ This section describes in detail the entities of the database model. Characteris
 * Semantic values
 
 Description attribute format:
-* _** The name of the attribute in the database **_  Data Type
+*  _**The name of the attribute in the database**_:  _**Data Type**_
 
 ### Пользователь (User)
 Атрибуты:
-* Идентификатор пользователя (UserId): Integer
-* Логин пользователя (Login): VarChar(50)
-* Пароль пользователя (Password): VarChar(50)
-* Имя пользователя (Name): VarChar(50)
-* Фамилия пользователя (Surname): VarChar(50)
-* Адрес электронной почты (Email): VarChar(50)<br/>
+* User identifier (UserId): Integer
+* User login (Login): VarChar(50)
+* User password (Password): VarChar(50)
+* User Name (Name): VarChar(50)
+* User surname (Surname): VarChar(50)
+* Electronic mail (Email): VarChar(50)<br/>
 
-**Идентификатор пользователя** - уникальное значение для каждого пользователя в рамках системы.<br/>
-Логин пользователя - уникальное символьное значения для каждого пользователя в рамках системы.<br/>
-Пароль пользователя - символьное значения каждого пользователя предназначеное для подтверждения личности и полномочий.<br/>
+**User identifier** - unique identifier for each user in the system.<br/>
+User login - unique symbolic identifier to each user within the system.<br/>
+User password  - a string of characters used for user authentication to prove identity.<br/>
 **Имя пользователя** - имя пользователя вводимое при регистрации.<br/>
 **Фамилия пользователя** - фамилия пользователя вводимое при регистраци.<br/>
 **Адрес электронной почты** - адрес электронной почты пользователя по средством которого с ним возможна связь.<br/>
