@@ -175,64 +175,66 @@ Attributes:
 **Product identifier** - unique identifier for each product within the system.<br/>
 **Product name** - unique symbolic identifier for each product within the system.<br/>
 **Product cost** - presumably the price of the finished product.<br/>
-**Margin** - margin on products. Produced by company.<br/>
+**Margin** - margin on products. Established by company.<br/>
 
-### Шаблон товара (ProductTemplate)
-Атрибуты:
-* Идентификатор шаблона товара (ProductTemplateId): Integer
-* Количество модулей (ModulesNumber): Integer
+### Product template (ProductTemplate)
+Attributes:
+* Product template identifier (ProductTemplateId): Integer
+* Number of modules (ModulesNumber): Integer
 
-**Идентификатор шаблона товара** - уникальное значение для каждого шаблона товара в рамках системы.<br/>
-**Количество модулей** - количество модулей данного типа необходимых для сборки мебели.<br/>
+**Product template identifier** - unique identifier for each product template within the system.<br/>
+**Number of modules** - number of modules required for the furniture assembly.<br/>
 
-### Модуль мебели (Module)
-Атрибуты:
-* Идентификатор модуля мебели (ModuleId): Integer
-* Тип модуля (ModuleType): VarChar(50)
+### Module (Module)
+Attributes:
+* Module identifier (ModuleId): Integer
+* Module type (ModuleType): VarChar(50)
 
-**Идентификатор модуля мебели** - уникальное значение для каждого модуля в рамках системы.<br/>
-**Тип модуля** - уникальное символьное значение для каждого модуля в рамках системы.<br/>
+**Module identifier** - unique identifier for each module within the system.<br/>
+**Module type** - unique symbolic identifier for each module type within the system.<br/>
 
-### Провайдер (Provider)
-Атрибуты:
-* Идентификатор провайдера (ProviderId): Integer
-* Название провайдера (ProviderName): VarChar(50)
-* Телефон (Phone): VarChar(50)
-* Адрес электронной почты (ProviderEmail): VarChar(50)
-* Почтовый индекс (ZIPcode): VarChar(50)
+### Provider (Provider)
+Attributes:
+* Provider identifier (ProviderId): Integer
+* Provider name (ProviderName): VarChar(50)
+* Provider phone (Phone): VarChar(50)
+* Electronic mail (ProviderEmail): VarChar(50)
+* zip code (ZIPcode): VarChar(50)
+* Provider login (Login): VarChar(50)
 
-**Идентификатор провайдера** - уникальное значение для каждого провайдера в рамках системы.<br/>
-**Название провайдера** - уникальное символьное значение для каждого провайдера в рамках системы.<br/>
-**Телефон** - контактный телефон для связи с провайдером.<br/>
-**Адрес электронной почты** - контактный адрес электронной почты для связи с провайдером.<br/>
-**Почтовый индекс** - почтовый индекс провайдера.<br/>
+**Provider identifier** - unique identifier for each provider within the system.<br/>
+**Provider name** - unique symbolic identifier for each provider within the system.<br/>
+**Phone** - contact phone number for communication with the provider.<br/>
+**Electronic mail* - e-mail which can used for communication with the provider.<br/>
+**zip code** - zip code provider.<br/>
+**Provider login** - login, which provider can use in system.<br/>
 
-### Запрос провайдеру (Request)
-Атрибуты:
-* Идентификатор запроса (RequestId): Integer
-* Дата запроса (RequestDate): Date
+### Request for provider (Request)
+Attributes:
+* Request identifier (RequestId): Integer
+* Request date (RequestDate): Date
 
-**Идентификатор запроса** - уникальное значение для каждого запроса к провайдеру в рамках системы.<br/>
-**Дата запроса** - дата запроса к провайдеру проиводимого компанией по сборке и продаже мебели.<br/>
+**Request identifier** - unique identifier for each request within the system.<br/>
+**Request date** - date of the request to the provider.<br/>
 
-### Пункт запроса (RequestUnit)
-Атрибуты:
-* Идентификатор пункта запроса (RequestUnitId): Integer
-* Количество модулей (RequestModuleCount): Integer
+### Request unit (RequestUnit)
+Attributes:
+* Request unit identifier (RequestUnitId): Integer
+* Number of modules (RequestModuleCount): Integer
 
-**Идентификатор пункта запроса** - уникальное значение для каждого пункта запроса в рамках системы.<br/>
-**Количество модулей** - запрашиваемое количество модулей.<br/>
+**Request unit identifier** - unique identifier for each request unit within the system.<br/>
+**Number of modules** - requested number of modules.<br/>
 
-### Груз (Cargo)
-Атрибуты:
-* Идентификатор груза (CargoId): Integer
-* Наценка на груз (CargoMarginCoefficient): Decimal
+### Shipment(Shipment)
+Attributes:
+* Shipment identifier (ShipmentId): Integer
+* Margin on the cargo (CargoMarginCoefficient): Decimal
 
 **Идентификатор груза** - уникальное значение для каждого груза в рамках системы.<br/>
 **Наценка на груз** - наценка на груз провайдером.<br/>
 
 ### Путевой лист (WayBill)
-Атрибуты:
+Attributes:
 * Идентификатор путевого листа (WayBillId): Integer
 * Дата отправки груза (DepartureDate): Date
 * Дата прибытия груза (DeliveryDate): Date
@@ -244,7 +246,7 @@ Attributes:
 **Цена доставки** - цена доставки груза компании.<br/>
 
 ### Поставляемый модуль (CargoUnit)
-Атрибуты:
+Attributes:
 * Идентификатор поставляемого модуля (CargoUnitId): Integer
 * Количество единиц поставляемого модуля (Count): Integer
 * Цена поставляемого модуля (Cost): Decimal
@@ -254,7 +256,7 @@ Attributes:
 **Цена поставляемого модуля** - цена модуля устанавливаемая провайдером.<br/>
 
 ### Склад модулей (StorageModuleUnit)
-Атрибуты:
+Attributes:
 * Идентификатор модуля на складе (StorageModuleUnitId): Integer
 * Количество единиц модулей (ModuleCount): Integer
 * Цена единицы модуля (UnitCost): Decimal
