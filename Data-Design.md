@@ -9,7 +9,7 @@
 ## <a name="tools"></a>Design tools
 The CASE-tool Sybase PowerDesigner 16.5.0.3982. was used to create a database model.
 ## <a name ="entities"> </a> Entities
-All entities names corresponds to the names of tables in the database.
+All entities names correspond to the names of tables in the database.
 Entities:
  * [User](#User)
  * [Role](#Role)
@@ -102,7 +102,7 @@ Attributes:
 
 **Feedback identifier** - unique identifier for each feedback about purchased product within the system.<br/>
 **Feedback text** - feedback text which describes the quality of the product.<br/>
-**Feedback date** - a time when the feedback was written.<br/>
+**Feedback date** - a time when the feedback had been written.<br/>
 **Feedback product rating** - product quality assessment.<br/>
 
 ### <a name ="Bonus"> </a> Personal discount (Bonus)
@@ -123,9 +123,9 @@ Attributes:
 * General discount percentage (PercentageSale): Decimal
 
 **General discount identifier** - unique identifier for each general discount within the system.<br/>
-**Start time** - start time for discount. Taken into account when ordering.<br/>
-**End time** - discount expiration time. Taken into account when ordering.<br/>
-**General discount percentage** - discount for a group of goods.<br/>
+**Start time** - start time for discount. It is added into account when ordering is performing.<br/>
+**End time** - discount expiration time.  It is added into account when ordering is performing.<br/>
+**General discount percentage** - discount for a group of products.<br/>
 
 ### <a name ="PaymentContract"> </a> Payment contract (PaymentContract)
 Attributes:
@@ -269,30 +269,30 @@ Attributes:
 
 ## <a name = "relations"> </a> Table Relationships
 
-1. **Relation Provider-Request.** To provider may be sent several requests. Relation type - one to many.
-2. **Relation Provider-Shipment.** The provider can generate several shipment. Relation type - one to many.
-3. **Relation Provider-module.** The provider may have to supply several types of modules. Relation type - one to many.
+1. **Relation Provider-Request.** To provider can send several requests. Relation type - one to many.
+2. **Relation Provider-Shipment.** The provider can generate several shipments. Relation type - one to many.
+3. **Relation Provider-module.** The provider can have to supply several types of modules. Relation type - one to many.
 4. **Relation Shipment-ShipmentUnit.** The shipment consists of one or more different shipment unit. Relation type - one to many.
 5. **Relation Shipment-Waybill.** Shipment has one waybill. Relation type - one to one.
 6. **Relation Request-RequestUnit.** Request has one or more different request unit. Relation type - one to many.
 7. **Relation User-Role.** The user have a single role. Relation type - many to one.
 8. **Relation User-Bonus.** The user can have one personal discount. Relation type - many to one.
-9. **Relation User-Order.** The user may make multiple orders. Relation type - one to many.
+9. **Relation User-Order.** The user can make multiple orders. Relation type - one to many.
 10. **Relation Order-PaymentContract.** The order has a single contract payment. Relation type - one to one.
 11. **Relation PaymentContract-Payment.** The payment contract consists of multiple payments. Relation type - one to many.
-12. **Relation PaymentContract-PaymentScheme.** The payment contract provide a single payment scheme. Relation type - many to one.
-13. **Relation PaymentScheme-PaymentType.** Payment scheme have a single payment type. Relation type - many to one.
+12. **Relation PaymentContract-PaymentScheme.** The payment contract provides a single payment scheme. Relation type - many to one.
+13. **Relation PaymentScheme-PaymentType.** Payment scheme has a single payment type. Relation type - many to one.
 14. **Relation Order-OrderUnit.** The order consists of multiple order units. Relation type - one to many.
 15. **Relation OrderUnit-Status.** Order unit have a single status at any time. Relation type - many to one.
 16. **Relation OrderUnit-ProductCatalogUnit.** Order unit consist of a single product. Relation type - many to one.
 17. **Relation ProductCatalogUnit-Sale.** Product may have a single discount. Relation type - many to one.
-18. **Relation User-Feedback.** User can leave some feedback. Relation type - one to many.
-19. **Relation ProductCatalogUnit-Feedback.** Product may have a several feedbacks. Relation type - one to many.
-20. **Relation ProductCatalogUnit-ProductTemplate.** Product consist of a multiple product template. Relation type - one to many.
-21. **Relation ProductTemplate-Module.** Product template represent a single module. Relation type - many to one.
+18. **Relation User-Feedback.** User can leave some feedbacks. Relation type - one to many.
+19. **Relation ProductCatalogUnit-Feedback.** Product may have several feedbacks. Relation type - one to many.
+20. **Relation ProductCatalogUnit-ProductTemplate.** Product consists of multiple product templates. Relation type - one to many.
+21. **Relation ProductTemplate-Module.** Product template represents a single module. Relation type - many to one.
 22. **Relation Module-StorageModuleUnit.** Module can be stored in only one location in the storage. Relation type - one to one.
-23. **Relation RequestUnit-Module.** Request unit represent a single module. Relation type - one to one.
-24. **Relation ShipmentUnit-Module.** Shipment unit represent a single module. Relation type - many to one.
+23. **Relation RequestUnit-Module.** Request unit represents a single module. Relation type - one to one.
+24. **Relation ShipmentUnit-Module.** Shipment unit represents a single module. Relation type - many to one.
 
 ## <a name = "model"> </a> Model
 ![Пользовательская часть](https://github.com/vviital/SCJ_Images/blob/master/User.PNG)
