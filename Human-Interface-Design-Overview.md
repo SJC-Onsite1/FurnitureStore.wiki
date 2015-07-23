@@ -65,6 +65,9 @@ It should be mentioned that this type of signing up registrates only customers. 
 
 After that user will see his personal profile too.
 
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/sign%20in.JPG)
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/sign%20up.JPG)
+
 ### <a name="company_profile"></a>Company profile
 
 Company profile includes personal information about the company and the set of 
