@@ -133,7 +133,7 @@ Attributes:
 
 **Payment contract identifier** - unique identifier for each payment contract within the system.<br/>
 
-### Payment scheme (PaymentScheme)
+### <a name ="PaymentScheme"> </a> Payment scheme (PaymentScheme)
 Attributes:
 * Payment scheme identifier (PaymentSchemeId): Integer
 * Payment period (Term): Date
@@ -147,7 +147,7 @@ Attributes:
 **Frequency of payments** - frequency of payment of the order under the contract.<br/>
 **Interest rate** - is the rate at which interest is paid by customers.<br/>
 
-### Payment type (PaymentType)
+### <a name ="PaymentType"> </a> Payment type (PaymentType)
 Attributes:
 * Payment type identifier (PaymentTypeId): Integer
 * Payment type name (TypeName): VarChar(50)
@@ -155,7 +155,7 @@ Attributes:
 **Payment type identifier** - unique identifier for each payment type within the system.<br/>
 **Payment type name** - unique symbolic identifier for each payment type within the system.<br/>
 
-### Payment (Payment)
+### <a name ="Payment"> </a> Payment (Payment)
 Attributes:
 * Payment identifier (PaymentId): Integer
 * Payment date (PaymentDate): Date
@@ -165,7 +165,7 @@ Attributes:
 **Payment date** - time payment of the order under the contract.<br/>
 **Payment sum** - payment amount under the contract.<br/>
 
-### Product (ProductCatalogUnit)
+### <a name ="ProductCatalogUnit"> </a> Product (ProductCatalogUnit)
 Attributes:
 * Product identifier (ProductCatalogUnitId): Integer
 * Product name (ProductName): VarChar(50)
@@ -177,7 +177,7 @@ Attributes:
 **Product cost** - presumably the price of the finished product.<br/>
 **Margin** - margin on products. Established by company.<br/>
 
-### Product template (ProductTemplate)
+### <a name ="ProductTemplate"> </a> Product template (ProductTemplate)
 Attributes:
 * Product template identifier (ProductTemplateId): Integer
 * Number of modules (ModulesNumber): Integer
@@ -185,7 +185,7 @@ Attributes:
 **Product template identifier** - unique identifier for each product template within the system.<br/>
 **Number of modules** - number of modules required for the furniture assembly.<br/>
 
-### Module (Module)
+### <a name ="Module"> </a> Module (Module)
 Attributes:
 * Module identifier (ModuleId): Integer
 * Module type (ModuleType): VarChar(50)
@@ -193,7 +193,7 @@ Attributes:
 **Module identifier** - unique identifier for each module within the system.<br/>
 **Module type** - unique symbolic identifier for each module type within the system.<br/>
 
-### Provider (Provider)
+### <a name ="Provider"> </a> Provider (Provider)
 Attributes:
 * Provider identifier (ProviderId): Integer
 * Provider name (ProviderName): VarChar(50)
@@ -209,7 +209,7 @@ Attributes:
 **zip code** - zip code provider.<br/>
 **Provider login** - login, which provider can use in system.<br/>
 
-### Request for provider (Request)
+### <a name ="Request"> </a> Request for provider (Request)
 Attributes:
 * Request identifier (RequestId): Integer
 * Request date (RequestDate): Date
@@ -217,7 +217,7 @@ Attributes:
 **Request identifier** - unique identifier for each request within the system.<br/>
 **Request date** - date of the request to the provider.<br/>
 
-### Request unit (RequestUnit)
+### <a name ="RequestUnit"> </a> Request unit (RequestUnit)
 Attributes:
 * Request unit identifier (RequestUnitId): Integer
 * Number of modules (RequestModuleCount): Integer
@@ -225,7 +225,7 @@ Attributes:
 **Request unit identifier** - unique identifier for each request unit within the system.<br/>
 **Number of modules** - requested number of modules.<br/>
 
-### Shipment (Shipment)
+### <a name ="Shipment"> </a> Shipment (Shipment)
 Attributes:
 * Shipment identifier (ShipmentId): Integer
 * Margin on the cargo (CargoMarginCoefficient): Decimal
@@ -233,7 +233,7 @@ Attributes:
 **Shipment identifier** - unique identifier for each shipment within the system.<br/>
 **Margin on the cargo** - margin on the cargo. Established by provider.<br/>
 
-### Waybill (WayBill)
+### <a name ="WayBill"> </a> Waybill (WayBill)
 Attributes:
 * Waybill identifier (WayBillId): Integer
 * Departure date (DepartureDate): Date
@@ -245,7 +245,7 @@ Attributes:
 **Delivery date** - shipment delivery date.<br/>
 **Delivery cost** - price of shipment delivery to the company.<br/>
 
-### Shipment unit (ShipmentUnit)
+### <a name ="ShipmentUnit"> </a> Shipment unit (ShipmentUnit)
 Attributes:
 * Shipment unit identifier (ShipmentUnitId): Integer
 * Number of modules (Count): Integer
@@ -255,7 +255,7 @@ Attributes:
 **Number of modules** - the number of supplied module units in the shipment.<br/>
 **Cost** - price of the module installed by provider.<br/>
 
-### Storage (StorageModuleUnit)
+### <a name ="StorageModuleUnit"> </a> Storage (StorageModuleUnit)
 Attributes:
 * Storage module unit identifier (StorageModuleUnitId): Integer
 * Number of modules (ModuleCount): Integer
