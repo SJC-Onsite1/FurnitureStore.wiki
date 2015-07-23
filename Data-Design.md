@@ -59,7 +59,7 @@ Attributes:
 **User surname** - user surname entered at registration.<br/>
 **Electronic mail* - e-mail which can used for communication with a user.<br/>
 
-### Role (Role)
+### <a name ="Role"> </a> Role (Role)
 Attributes:
 * Role identifier (RoleId): Integer
 * Role name (RoleName): VarChar(50)<br/>
@@ -67,7 +67,7 @@ Attributes:
 **Role identifier** - unique identifier for each user's role within the system.<br/>
 **Role name** - unique symbolic identifier for each user's role within the system.<br/>
 
-### Order (Order)
+### <a name ="Order"> </a> Order (Order)
 Attributes:
 * Order identifier (OrderId): Integer
 * Order date (OrderDate): Date
@@ -77,7 +77,7 @@ Attributes:
 **Order date** - registration time of the order in system.<br/>
 **Date of order execution** - execution time of the order in system.<br/>
 
-### Order unit (OrderUnit)
+### <a name ="OrderUnit"> </a> Order unit (OrderUnit)
 Attributes:
 * Order unit identifier (OrderUnitId): Integer
 * Order unit cost (OrderUnitCost): Integer
@@ -85,7 +85,7 @@ Attributes:
 **Order unit identifier** - unique identifier for each order unit within the system.<br/>
 **Order unit cost** - cost of goods (order unit). This field is evaluated once during the ordering process and remains unchanged rest of time.<br/>
 
-### Order status (Status)
+### <a name ="Status"> </a> Order status (Status)
 Attributes:
 * Order status identifier (StatusId): Integer
 * Status name (StatusName): VarChar(50)<br/>
@@ -93,7 +93,7 @@ Attributes:
 **Order status identifier** - unique identifier for each order status within the system.<br/>
 **Status name** - unique symbolic identifier for each order status within the system.<br/>
 
-### Feedback (Feedback)
+### <a name ="Feedback"> </a> Feedback (Feedback)
 Attributes:
 * Feedback identifier (FeedbackId): Integer
 * Feedback text (Text): VarChar(512)
@@ -105,7 +105,7 @@ Attributes:
 **Feedback date** - a time when the feedback was written.<br/>
 **Feedback product rating** - product quality assessment.<br/>
 
-### Personal discount (Bonus)
+### <a name ="Bonus"> </a> Personal discount (Bonus)
 Attributes:
 * Personal discount identifier (BonusId): Integer
 * Total value of purchases (SumBound): Decimal
@@ -115,7 +115,7 @@ Attributes:
 **Total value of purchases** - minimum total cost of purchases for receiving the personal discount.<br/>
 **Percentage discount** - discount percentage for the user for any types of products.<br/>
 
-### General discount (Sale)
+### <a name ="Sale"> </a> General discount (Sale)
 Attributes:
 * General discount identifier (SaleId): Integer
 * Start time (StartTime): Date
@@ -127,7 +127,7 @@ Attributes:
 **End time** - discount expiration time. Taken into account when ordering.<br/>
 **General discount percentage** - discount for a group of goods.<br/>
 
-### Payment contract (PaymentContractId)
+### <a name ="PaymentContract"> </a> Payment contract (PaymentContract)
 Attributes:
 * Payment contract identifier (PaymentContractId): Integer
 
