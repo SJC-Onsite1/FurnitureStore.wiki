@@ -143,27 +143,27 @@ Attributes:
 
 **Payment scheme identifier** - unique identifier for each payment scheme within the system.<br/>
 **Payment period** - period for which payment is extended for the purchase.<br/>
-**Penalty** - .<br/>
+**Penalty** - penalties for failure to pay on time.<br/>
 **Frequency of payments** - frequency of payment of the order under the contract.<br/>
 **Interest rate** - is the rate at which interest is paid by customers.<br/>
 
-### Тип оплаты товара (PaymentType)
-Атрибуты:
-* Идентификатор типа оплаты товара (PaymentTypeId): Integer
-* Название типа (TypeName): VarChar(50)
+### Payment type (PaymentType)
+Attributes:
+* Payment type identifier (PaymentTypeId): Integer
+* Payment type name (TypeName): VarChar(50)
 
-**Идентификатор типа оплаты товара** - уникальное значение для каждого типа оплаты товара в рамках системы.<br/>
-**Название типа** - название типа оплаты товара. Например: кредит, рассрочка, единоразовый платеж.<br/>
+**Payment type identifier** - unique identifier for each payment type within the system.<br/>
+**Payment type name** - unique symbolic identifier for each payment type within the system.<br/>
 
-### Платеж (Payment)
-Атрибуты:
-* Идентификатор платежа (PaymentId): Integer
-* Дата платежа (PaymentDate): Date
-* Сумма платежа (PaymentSum): Decimal
+### Payment (Payment)
+Attributes:
+* Payment identifier (PaymentId): Integer
+* Payment date (PaymentDate): Date
+* Payment sum (PaymentSum): Decimal
 
-**Идентификатор платежа** - уникальное значение для каждого платежа в рамках системы.<br/>
-**Дата платежа** - время оплаты покупателем платежа в рамках контракта на оплату.<br/>
-**Сумма платежа** - денежные средства внесенный покупателем в рамках оплаты товара в рамках контракта.<br/>
+**Payment identifier** - уникальное значение для каждого платежа в рамках системы.<br/>
+**Payment date** - время оплаты покупателем платежа в рамках контракта на оплату.<br/>
+**Payment sum** - денежные средства внесенный покупателем в рамках оплаты товара в рамках контракта.<br/>
 
 ### Товар (ProductCatalogUnit)
 Атрибуты:
