@@ -85,6 +85,7 @@ It also provides abilities to check presence of modules required to fill an orde
 - when the order is ready, change status on "Done".
 
 ![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/order%20management.JPG)
+![](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/order%20info.JPG)
 
 
 ### <a name="module_list"></a>Catalog of modules
