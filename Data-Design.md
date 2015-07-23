@@ -11,28 +11,28 @@ The CASE-tool Sybase PowerDesigner 16.5.0.3982. was used to create a database mo
 ## <a name ="entities"> </a> Entities
 All entities names corresponds to the names of tables in the database.
 Entities:
- * [User]()
- * [Role]()
- * [Order]()
- * [OrderUnit]()
- * [Status]()
- * [Feedback]()
- * [Bonus]()
- * [Sale]()
- * [PaymentContract]()
- * [PaymentScheme]()
- * [PaymentType]()
- * [Payment]()
- * [ProductCatalogUnit]()
- * [ProductTemplate]()
- * [Module]()
- * [Provider]()
- * [Request]()
- * [RequestUnit]()
- * [Shipment]()
- * [WayBill]()
- * [ShipmentUnit]()
- * [StorageModuleUnit]()
+ * [User](#User)
+ * [Role](#Role)
+ * [Order](#Order)
+ * [OrderUnit](#OrderUnit)
+ * [Status](#Status)
+ * [Feedback](#Feedback)
+ * [Bonus](#Bonus)
+ * [Sale](#Sale)
+ * [PaymentContract](#PaymentContract)
+ * [PaymentScheme](#PaymentScheme)
+ * [PaymentType](#PaymentType)
+ * [Payment](#Payment)
+ * [ProductCatalogUnit](#ProductCatalogUnit)
+ * [ProductTemplate](#ProductTemplate)
+ * [Module](#Module)
+ * [Provider](#Provider)
+ * [Request](#Request)
+ * [RequestUnit](#RequestUnit)
+ * [Shipment](#Shipment)
+ * [WayBill](#WayBill)
+ * [ShipmentUnit](#ShipmentUnit)
+ * [StorageModuleUnit](#StorageModuleUnit)
 
 ## <a name = "entities_desc"> </a> Entities description
 This section describes in detail the entities of the database model. Characteristics of entities is represented in the following form:
@@ -43,7 +43,7 @@ This section describes in detail the entities of the database model. Characteris
 Description attribute format:
 *  _**The name of the attribute in the database**_:  _**Data Type**_
 
-### User (User)
+### <a name ="User"> </a> User (User)
 Attributes:
 * User identifier (UserId): Integer
 * User login (Login): VarChar(50)
