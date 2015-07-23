@@ -178,7 +178,7 @@ Shows a  list of chosen products, their number and total price. It is possible t
 
 Displays a list of products with information about them.
 
-The administrator has the right to add or remove items from the database.
+The administrator has the right to add, edit or remove items from the database.
 
 When he clicks on "Add" button, pop up shows up with fields in which is possible to enter info about the product.
 
@@ -189,20 +189,20 @@ In the case of a clicking "Delete" button pop up asks you to confirm the operati
 
 Displays a list of sales with the information about each of them (time until it ends, the list of products, the amount of discount).
 
-It is possible to add a new sale, or remove one of the existing ones.
+It is possible to add a new sale, edit or remove one of the existing ones.
 
 ### <a name="bonus_management"></a>Bonuses management page
 
 Displays a listo f bonuses with information about each of then (sum of products bought by customer, the size of the discount).
 
-It is possible to add a new bonus or remove one of the existing ones.
+It is possible to add a new bonus, edit or remove one of the existing ones.
 
 
 ### <a name="payment_scheme_management"></a>Payment schemes management page
 
 Displays a list of of schemes for calculating the information for payment contract (time, cycle, percent).
 
-It is possible to add a new scheme or delete one of the existing ones.
+It is possible to add a new scheme, edit or delete one of the existing ones.
 
 ### <a name="feedback_management"></a>Feedback managment page
 
