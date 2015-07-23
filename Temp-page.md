@@ -86,33 +86,33 @@ Attributes:
 
 ### Order status (Status)
 Attributes:
-* Идентификатор статуса заказа (StatusId): Integer
-* Название статуса (StatusName): VarChar(50)<br/>
+* Order status identifier (StatusId): Integer
+* Status name (StatusName): VarChar(50)<br/>
 
-**Идентификатор статуса заказа** - уникальное значение для каждого статуса заказа пользователя в рамках системы.<br/>
-**Название статуса заказа** - уникальное значение для каждого статуса заказа пользователя в рамках системы.<br/>
+**Order status identifier** - unique identifier for each order status within the system.<br/>
+**Status name** - unique symbolic identifier for each order status within the system.<br/>
 
 ### Отзыв (Feedback)
 Attributes:
-* Идентификатор отзыва (FeedbackId): Integer
-* Текст отзыва (Text): VarChar(512)
-* Дата отзыва (FeedbackDate): Date
-* Оценка отзыва (Range): Integer
+* Feedback identifier (FeedbackId): Integer
+* Feedback text (Text): VarChar(512)
+* Feedback date (FeedbackDate): Date
+* Feedback product rating (Range): Integer
 
-**Идентификатор отзыва** - уникальное значение для каждого отзыва пользователя в рамках системы.<br/>
-**Текст отзыва** - текст отзыва пользователя.<br/>
-**Дата отзыва** - время написания пользователем отзыва.<br/>
-**Оценка отзыва** - балл выставленный пользователем за товар.<br/>
+**Feedback identifier** - unique identifier for each feedback about purchased product within the system.<br/>
+**Feedback text** - feedback text which describes the quality of the product.<br/>
+**Feedback date** - a time when the feedback was written.<br/>
+**Feedback product rating** - product quality assessment.<br/>
 
-### Персональная скидка (Bonus)
-Атрибуты:
-* Идентификатор персональной скидки (BonusId): Integer
-* Сумма покупок (MoneyValueBound): Decimal
-* Процент скидки (Percentage): Decimal
+### Personal discount (Bonus)
+Attributes:
+* Personal discount identifier (BonusId): Integer
+* Total value of purchases (SumBound): Decimal
+* Percentage discount (Percentage): Decimal
 
-**Идентификатор персональной скидки** - уникальное значение для каждой персональной скидки пользователя в рамках системы.<br/>
-**Сумма покупок** - минимальная сумма покупок пользователя для получения персональной скидки.<br/>
-**Процент скидки** - процент скидки для пользователя на любые виды товаров.<br/>
+**Personal discount identifier** - unique identifier for each personal discount within the system.<br/>
+**Total value of purchases** - minimum total cost of purchases for receiving the personal discount.<br/>
+**Percentage discount** - discount percentage for the user for any types of products.<br/>
 
 ### Общая скидка на товар (Sale)
 Атрибуты:
