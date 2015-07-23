@@ -19,7 +19,5 @@ Spring Security is a framework for configuring security processes of authenticat
 ## A layer for representing the data
 For the realization of user interface and processing the dynamic data on pages we decided to use such technologies as JSP and DHTML.
 We use Apache Tiles to realize The Composite View pattern to make pages that share similar structures.
-## UML diagram 
-![Class diagram](https://github.com/SJC-Onsite1/FurnitureStore/blob/master/SpecificationImage/ClassDiagramBuisnessModel.jpg)
 
 P.S Our project consists of some separated modules. All of them will be loaded with the help of Maven.
