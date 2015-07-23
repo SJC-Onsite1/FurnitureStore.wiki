@@ -225,47 +225,47 @@ Attributes:
 **Request unit identifier** - unique identifier for each request unit within the system.<br/>
 **Number of modules** - requested number of modules.<br/>
 
-### Shipment(Shipment)
+### Shipment (Shipment)
 Attributes:
 * Shipment identifier (ShipmentId): Integer
 * Margin on the cargo (CargoMarginCoefficient): Decimal
 
-**Идентификатор груза** - уникальное значение для каждого груза в рамках системы.<br/>
-**Наценка на груз** - наценка на груз провайдером.<br/>
+**Shipment identifier** - unique identifier for each shipment within the system.<br/>
+**Margin on the cargo** - margin on the cargo. Established by provider.<br/>
 
-### Путевой лист (WayBill)
+### Waybill (WayBill)
 Attributes:
-* Идентификатор путевого листа (WayBillId): Integer
-* Дата отправки груза (DepartureDate): Date
-* Дата прибытия груза (DeliveryDate): Date
-* Цена доставки (DeliveryCost): Decimal
+* Waybill identifier (WayBillId): Integer
+* Departure date (DepartureDate): Date
+* Delivery date (DeliveryDate): Date
+* Delivery cost (DeliveryCost): Decimal
 
-**Идентификатор путевого листа** - уникальное значение для каждого путевого листа в рамках системы.<br/>
-**Дата отправки груза** - дата отправки груза провайдером.<br/>
-**Дата прибытия груза** - дата доставки груза компании.<br/>
-**Цена доставки** - цена доставки груза компании.<br/>
+**Waybill identifier** - unique identifier for each waybill within the system.<br/>
+**Departure date** - shipment departure date.<br/>
+**Delivery date** - shipment delivery date.<br/>
+**Delivery cost** - price of shipment delivery to the company.<br/>
 
-### Поставляемый модуль (CargoUnit)
+### Shipment unit (ShipmentUnit)
 Attributes:
-* Идентификатор поставляемого модуля (CargoUnitId): Integer
-* Количество единиц поставляемого модуля (Count): Integer
-* Цена поставляемого модуля (Cost): Decimal
+* Shipment unit identifier (ShipmentUnitId): Integer
+* Number of modules (Count): Integer
+* Cost (Cost): Decimal
 
-**Идентификатор поставляемого модуля** - уникальное значение для каждого поставляемого модуля в рамках системы.<br/>
-**Количество единиц поставляемого модуля** - количесто единиц данного модуля в грузе.<br/>
-**Цена поставляемого модуля** - цена модуля устанавливаемая провайдером.<br/>
+**Shipment unit identifier** - unique identifier for each shipment unit within the system.<br/>
+**Number of modules** - the number of supplied module units in the shipment.<br/>
+**Cost** - price of the module installed by provider.<br/>
 
-### Склад модулей (StorageModuleUnit)
+### Storage (StorageModuleUnit)
 Attributes:
-* Идентификатор модуля на складе (StorageModuleUnitId): Integer
-* Количество единиц модулей (ModuleCount): Integer
-* Цена единицы модуля (UnitCost): Decimal
-* Дата поставки (DateOfDelivery): Date
+* Storage module unit identifier (StorageModuleUnitId): Integer
+* Number of modules (ModuleCount): Integer
+* Cost (UnitCost): Decimal
+* Date of delivery (DateOfDelivery): Date
 
-**Идентификатор модуля на складе** - уникальное значение для каждого модуля на складе в рамках системы.<br/>
-**Количество единиц модулей** - количество единиц модулей на складе в текущий момент времени.<br/>
-**Цена единицы модуля** - текущая цена единицы модуля.<br/>
-**Дата поставки** - дата поставки модуля на склад.<br/>
+**Storage module unit identifier** - unique identifier for each module unit in the storage within the system.<br/>
+**Number of modules** - current number of supplied module units in the storage.<br/>
+**Cost** - current module unit cost.<br/>
+**Date of delivery** - the date of delivery module units to the storage.<br/>
 
 ## <a name = "relations"> </a> Table Relationships
 
