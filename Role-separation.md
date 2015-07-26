@@ -1,4 +1,4 @@
-To start working with web application a person have to login or sign up. There are different types of users there.
+To start working with a web application a person have to login or sign up. There are different types of users there.
 
 That's why we have a role separation in our web application.
 There are four following roles:
