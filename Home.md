@@ -17,7 +17,6 @@ The project involves the use of following **technologies**:
 The solution is provided by development group **Onsite-1 SJC-2015**:
 
  - Maxim Sorokin
- - Vitaly Zanevsky
  - Dobrilko Ekaterina
 
 **Problem description:**
