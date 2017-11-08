@@ -1,0 +1,1 @@
+`People do not lack strength, they lack will`
